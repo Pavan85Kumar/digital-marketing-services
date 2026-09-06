@@ -1,6 +1,6 @@
 # GrowthForge — Digital Marketing Services Template
 
-A modern, responsive, conversion-focused digital marketing services webpage built for the **Web & Product Development internship assignment (Option 3: UI/UX + Functional Frontend)**.
+A modern, responsive, conversion-focused digital marketing services webpage.
 
 **Stack:** Vanilla HTML, CSS, JavaScript (no build step, hosts anywhere, fast-loading).
 
@@ -28,9 +28,7 @@ A modern, responsive, conversion-focused digital marketing services webpage buil
 Just open `index.html` in a browser. (Optional: `python3 -m http.server` then visit http://localhost:8000.)
 
 ## 🌐 Live link options
-**GitLab Pages (automatic):** every push to the default branch runs the `pages` job. After it finishes, find the URL under **Deploy > Pages** — typically `https://sairamuk2005-group.gitlab.io/digital-marketing-services/`.
-
-**Netlify:** drag-and-drop the project folder at https://app.netlify.com/drop for an instant `*.netlify.app` link.
-
+**GitLab Pages (automatic):** 
+**Netlify:** 
 ## 🎨 Design deliverable
-See `DESIGN.md` for the full design system. To produce an editable Figma file fast, use the **html.to.design** Figma plugin and paste the live Pages URL.
+See `DESIGN.md` for the full design system. To produce an editable Figma file fast, use the **html.to.design** Figma plugin .
